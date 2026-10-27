@@ -10,16 +10,16 @@ Repo ini punya dua versi:
 
 | Versi | Ukuran | Untuk Platform |
 |---|---|---|
-| **Full** (`SKILL.md` / `system-prompt.md`) | sekitar 23 KB (English) / 38 KB (Indonesia), di luar referensi | Projects, Gems, agents, API, atau platform yang menerima file referensi |
-| **Lite** (`SKILL-lite.md`) | sekitar 3,5 KB (English) / 4 KB (Indonesia) | Chat atau kolom instruksi dengan batas lebih ketat; periksa batas karakter |
+| **Full** (`SKILL.md` / `system-prompt.md`) | sekitar 27 KB (English) / 41 KB (Indonesia), di luar referensi | Projects, skills, agents, API, atau platform yang menerima file referensi |
+| **Lite** (`SKILL-lite.md`) | sekitar 4 KB (English) / 4,3 KB (Indonesia) | Chat atau kolom instruksi dengan batas lebih ketat; periksa batas karakter |
 
 Lite tetap lebih dari 1.500 karakter, jadi mungkin tidak muat di kolom instruksi akun ChatGPT Free/Go. Pilih dan tempel hanya aturan yang sesuai dengan batas platform, atau unggah Full sebagai file referensi bila platform mendukungnya. Tidak ada versi yang dijamin muat di semua kolom instruksi.
 
 Bahasa: pilih folder `indonesian/` (Bahasa Indonesia) atau `english/` (English).
 
-Cakupan model dan sumber rilis v4: [Bahasa Indonesia](indonesian/references/model-coverage.md) | [English](english/references/model-coverage.md).
+Cakupan model, sumber rilis, dan studi pola khas model (v4.2): [Bahasa Indonesia](indonesian/references/model-coverage.md) | [English](english/references/model-coverage.md).
 
-Panduan tata bahasa v4.1: [Bahasa Indonesia](indonesian/references/language-editing.md) | [English](english/references/language-editing.md). Saat menyalin adapter Full (`AGENTS.md`, `GEMINI.md`, atau `system-prompt.md`), sediakan juga folder `references/` dari bahasa yang sama di lokasi relatif yang diminta, atau unggah referensinya sebagai sumber proyek. Untuk kolom yang hanya menerima teks, Lite memuat pemeriksaan inti; referensi menambah contoh jika platform mendukung file.
+Panduan tata bahasa: [Bahasa Indonesia](indonesian/references/language-editing.md) | [English](english/references/language-editing.md). Saat menyalin adapter Full (`AGENTS.md`, `GEMINI.md`, atau `system-prompt.md`), sediakan juga folder `references/` dari bahasa yang sama di lokasi relatif yang diminta, atau unggah referensinya sebagai sumber proyek. Untuk kolom yang hanya menerima teks, Lite memuat pemeriksaan inti; referensi menambah contoh jika platform mendukung file.
 
 Untuk membangun empat paket dari checkout ini, jalankan `python scripts/build_skills.py`; gunakan `python scripts/build_skills.py --check` untuk memeriksa paket tanpa menulis ulang. Perintah ini hanya memakai pustaka standar Python dan tidak memanggil API model.
 
@@ -27,10 +27,20 @@ Untuk membangun empat paket dari checkout ini, jalankan `python scripts/build_sk
 
 ## ChatGPT
 
+### Skills di ChatGPT (Business, Enterprise, Healthcare, Edu)
+
+Skills tersedia untuk pengguna ChatGPT Business, Enterprise, Healthcare, dan Edu yang memenuhi syarat, sesuai pengaturan workspace.
+
+1. Unduh paket dari [rilis v4.2](https://gitlab.com/adenaufal/anti-slop-writing/-/releases/v4.2), lalu ekstrak (file `.skill` adalah ZIP). Hasilnya folder skill berisi `SKILL.md` dan `references/`.
+2. Buka **Skills → Create → Upload from your computer**, lalu unggah folder skill atau paketnya; format yang diterima bisa berbeda. Jika pengunggah meminta `.zip`, ganti ekstensi `.skill` menjadi `.zip` tanpa mengemas ulang.
+3. ChatGPT memindai skill yang diunggah sebelum skill bisa dipakai. Admin workspace dapat membatasi unggahan skill.
+
+Sumber: [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
+
 ### Custom Instructions (gratis + Plus + Team)
 
 1. Buka **Settings → Personalization → Custom Instructions** (nama/menu dapat berbeda antar perangkat).
-2. Tempel aturan pilihan. Batas resmi saat ini: Free dan Go hingga 1.500 karakter; Plus, Pro, Enterprise, Business, dan Education hingga 5.000 karakter. Lite v4.1 English sekitar 3.500 karakter dan Indonesia sekitar 4.000 karakter; keduanya melampaui 1.500 karakter. Pilih beberapa aturan utama agar sesuai dengan batas akun Anda.
+2. Tempel aturan pilihan. Batas resmi saat ini: Free dan Go hingga 1.500 karakter; Plus, Pro, Enterprise, Business, dan Education hingga 5.000 karakter. Lite English sekitar 3.900 karakter dan Indonesia sekitar 4.200 karakter; keduanya melampaui 1.500 karakter. Pilih beberapa aturan utama agar sesuai dengan batas akun Anda.
 3. Klik **Save**
 4. Tiap chat baru otomatis pakai instruksi ini
 
@@ -56,19 +66,18 @@ Project instructions berlaku di dalam project; file sumber dapat dipakai sebagai
 
 ## Gemini (Google)
 
-### Gems (gemini.google.com)
+### Skills di aplikasi Gemini (pengganti Gems)
 
-Gems = custom Gemini dengan system instructions.
+Sejak 30 September 2026, aplikasi Gemini punya skills, dan Google menyatakan skills akan menggantikan Gems. Gems yang ada akan dikonversi otomatis saat Gems dihapus. Skills bisa dipakai tanpa langganan Google AI.
 
-1. Buka [gemini.google.com](https://gemini.google.com)
-2. Sidebar kiri → **Gems** → **+ New Gem**
-3. Di **Instructions**: paste isi `indonesian/GEMINI.md` atau `english/GEMINI.md`
-4. Kasih nama (misal: "Anti-Slop Writer ID"), deskripsi singkat
-5. **Save**
+1. Unduh paket dari [rilis v4.2](https://gitlab.com/adenaufal/anti-slop-writing/-/releases/v4.2), lalu ekstrak (file `.skill` adalah ZIP). Folder hasilnya, misalnya `anti-slop-writing-id`, memuat `SKILL.md` di folder utamanya.
+2. Buka [gemini.google.com](https://gemini.google.com) → **Customize** (atau **More → Customize**) → **Skills**.
+3. Klik **Create → Upload**, lalu pilih folder tersebut. Bisa juga memilih `SKILL.md` saja, tetapi file referensi hanya ikut bila diunggah bersama skill.
+4. Periksa isinya, lalu klik **Create**. Panggil dengan `/` di chat, atau biarkan Gemini memakainya saat relevan.
 
-Pakai Gem itu tiap kali mau nulis tanpa slop.
+Untuk memperbarui file referensi, unggah ulang seluruh skill. Sumber: [Create & manage skills for Gemini Apps](https://support.google.com/gemini/answer/17094296).
 
-Jangan mengandalkan batas karakter tetap; periksa batas akun Anda. Jika Full tidak muat, tambahkan aturan pilihan dan unggah berkas sebagai sumber bila tersedia.
+Jika akun Anda masih memakai Gems, tempel isi `indonesian/GEMINI.md` atau `english/GEMINI.md` ke **Instructions** di Gem baru. Periksa batas akun; jika Full tidak muat, tambahkan aturan pilihan dan unggah berkas sebagai sumber bila tersedia.
 
 ### Gemini API (developers)
 
@@ -89,15 +98,13 @@ response = client.models.generate_content(
 )
 ```
 
-Model ID: [Gemini API model catalog](https://ai.google.dev/gemini-api/docs/models).
+Model ID: [Gemini API model catalog](https://ai.google.dev/gemini-api/docs/models). Model lain, termasuk `gemini-4-argon`, tercantum di katalog yang sama.
 
 Untuk Bahasa Indonesia, pakai `indonesian/system-prompt.md`.
 
-### Gemini Advanced (di Google Workspace)
+### Gemini di Google Workspace
 
-1. Buka Gemini di Google Workspace (Docs, Gmail, dll)
-2. Di panel Gemini, sayangnya belum ada custom system prompt untuk user biasa
-3. Workaround: copy isi skill, paste di awal prompt lo tiap kali mau nulis
+Google mengumumkan skills untuk aplikasi Gemini dan Workspace pada September 2026 ([Workspace Updates](https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html)). Ketersediaannya bergantung pada edisi Workspace dan pengaturan admin. Jika skills belum tersedia di akun Anda, tempel aturan pilihan di awal prompt setiap kali menulis.
 
 ---
 
@@ -108,7 +115,7 @@ Untuk Bahasa Indonesia, pakai `indonesian/system-prompt.md`.
 GitHub Copilot Chat baca `.github/copilot-instructions.md` dari root repo:
 
 ```bash
-git clone https://github.com/adenaufal/anti-slop-writing /tmp/anti-slop-writing
+git clone https://gitlab.com/adenaufal/anti-slop-writing.git /tmp/anti-slop-writing
 mkdir -p .github
 cp /tmp/anti-slop-writing/indonesian/AGENTS.md .github/copilot-instructions.md
 ```
@@ -156,7 +163,7 @@ with open("english/system-prompt.md", encoding="utf-8") as f:
 
 client = OpenAI()
 response = client.chat.completions.create(
-    model="gpt-6-sol",
+    model="gpt-6.1-sol",
     messages=[
         {"role": "system", "content": sp},
         {"role": "user", "content": "Tulis artikel 500 kata tentang kopi Aceh Gayo."}
@@ -164,7 +171,7 @@ response = client.chat.completions.create(
 )
 ```
 
-Model ID: [`gpt-6-sol` API docs](https://developers.openai.com/api/docs/models/gpt-6-sol).
+Model ID: [`gpt-6.1-sol` API docs](https://developers.openai.com/api/docs/models/gpt-6.1-sol).
 
 Untuk Indonesian: pakai `indonesian/system-prompt.md`.
 
@@ -185,9 +192,9 @@ response = client.messages.create(
 )
 ```
 
-Model ID: [Claude Opus 5.5](https://www.anthropic.com/claude/opus).
+Model ID: [Claude Opus 5.5](https://www.anthropic.com/claude/opus). Untuk biaya lebih rendah, pakai `claude-sonnet-5-5` atau `claude-haiku-5-5`.
 
-### xAI API (Grok)
+### SpaceXSI (xAI) API (Grok)
 
 Pakai model API `grok-4.7` dengan klien OpenAI-compatible. Simpan API key di environment variable `XAI_API_KEY`; jangan tempel key langsung di kode.
 
@@ -219,7 +226,7 @@ Di awal chat, tempel isi `indonesian/SKILL-lite.md` sebagai instruksi menulis. J
 
 ```bash
 # Clone repo
-git clone https://github.com/adenaufal/anti-slop-writing /tmp/anti-slop-writing
+git clone https://gitlab.com/adenaufal/anti-slop-writing.git /tmp/anti-slop-writing
 
 # Bikin Modelfile
 cat > Modelfile <<EOF
@@ -259,14 +266,14 @@ Biasanya ada field **System Prompt** atau **Character Card**. Paste isi `system-
 
 ### Claude.ai Web
 
-1. Unduh paket Full atau Lite untuk bahasa yang dipilih dari [Release v4.1](https://github.com/adenaufal/anti-slop-writing/releases/tag/v4.1).
+1. Unduh paket Full atau Lite untuk bahasa yang dipilih dari [Release v4.2](https://gitlab.com/adenaufal/anti-slop-writing/-/releases/v4.2).
 2. Di Claude.ai, buka **Customize → Skills → + Create skill → Upload a skill**, lalu unggah paket dan aktifkan skill. Jika kolom unggah hanya menerima `.zip`, ganti ekstensi `.skill` menjadi `.zip` tanpa membongkar isinya.
 3. Ikuti [panduan resmi Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) untuk mengaktifkan fitur yang diperlukan. Setelah skill aktif, minta Claude menulis atau menyunting teks.
 
 ### Claude Code
 
 ```bash
-git clone https://github.com/adenaufal/anti-slop-writing anti-slop-writing
+git clone https://gitlab.com/adenaufal/anti-slop-writing.git anti-slop-writing
 mkdir -p ~/.claude/skills/anti-slop-writing-id
 cp -R anti-slop-writing/indonesian/. ~/.claude/skills/anti-slop-writing-id/
 ```
@@ -289,7 +296,7 @@ Ganti dari `SKILL.md` ke `SKILL-lite.md`. Kalau masih kepanjangan, potong bagian
 ### Output masih kedengaran AI
 1. Cek platform lo support system prompt dengan benar. Beberapa tool chat web nggak support.
 2. Kalau Custom Instructions kepotong, mungkin cuma sebagian yang kepake.
-3. Test dengan prompt kayak: "Tulis ulang paragraf ini biar lebih natural, zero em dash." Kalau hasilnya masih pakai em dash, system prompt nggak aktif.
+3. Uji dengan suntingan yang harus mempertahankan makna, misalnya: "Tulis ulang pengumuman ini menjadi tepat tiga butir: hanya uji coba yang ditunda; peluncuran belum dibatalkan; tanggal baru belum ditentukan." Periksa format dan kata pembatasnya. Satu instruksi yang gagal belum tentu berarti skill tidak aktif, dan tanda baca saja bukan cara menguji aktivasi.
 
 ### Output di Indonesian masih pakai "Anda" di konteks santai
 Tambahkan di prompt lo: "Pakai tier [semi-formal/informal], jangan pakai 'Anda'."
@@ -310,23 +317,33 @@ This repo has two versions:
 
 | Version | Size | Best For |
 |---|---|---|
-| **Full** (`SKILL.md` / `system-prompt.md`) | about 20 KB (English) / 40 KB (Indonesian) currently | Projects, Gems, agents, APIs, or platforms that accept reference files |
-| **Lite** (`SKILL-lite.md`) | about 2 KB (English) / 4 KB (Indonesian) | Chats or instruction fields with tighter limits; check the character limit |
+| **Full** (`SKILL.md` / `system-prompt.md`) | about 27 KB (English) / 41 KB (Indonesian), excluding references | Projects, skills, agents, APIs, or platforms that accept reference files |
+| **Lite** (`SKILL-lite.md`) | about 4 KB (English) / 4.3 KB (Indonesian) | Chats or instruction fields with tighter limits; check the character limit |
 
 Lite still exceeds 1,500 characters, so it may not fit ChatGPT Free/Go instruction fields. Select and paste only rules that fit the platform's displayed limit, or upload Full as a reference file where supported. No version is guaranteed to fit every instruction field.
 
 Language: pick `english/` or `indonesian/` folder.
 
-For v4 model coverage and release sources, see [English](english/references/model-coverage.md) | [Bahasa Indonesia](indonesian/references/model-coverage.md).
+For model coverage, release sources, and measured tell studies (v4.2), see [English](english/references/model-coverage.md) | [Bahasa Indonesia](indonesian/references/model-coverage.md).
 
 ---
 
 ## ChatGPT
 
+### Skills in ChatGPT (Business, Enterprise, Healthcare, Edu)
+
+Skills are available to eligible ChatGPT Business, Enterprise, Healthcare, and Edu users, subject to workspace settings.
+
+1. Download a package from the [v4.2 release](https://gitlab.com/adenaufal/anti-slop-writing/-/releases/v4.2) and extract it (a `.skill` file is a ZIP). You get a skill folder with `SKILL.md` and `references/`.
+2. Go to **Skills → Create → Upload from your computer** and upload the skill folder or package; accepted formats may vary. If the uploader asks for `.zip`, rename `.skill` to `.zip` without repacking.
+3. ChatGPT scans an uploaded skill before it becomes available. Workspace admins can restrict skill uploads.
+
+Source: [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
+
 ### Custom Instructions (Free + Plus + Team)
 
 1. Open **Settings → Personalization → Custom Instructions** (menu labels may vary by device).
-2. Paste selected rules. Current official limits: up to 1,500 characters for Free and Go; up to 5,000 for Plus, Pro, Enterprise, Business, and Education. The English Lite file is about 2 KB and the Indonesian Lite file about 4 KB; both exceed 1,500 characters. Select a few core rules that fit your account's limit.
+2. Paste selected rules. Current official limits: up to 1,500 characters for Free and Go; up to 5,000 for Plus, Pro, Enterprise, Business, and Education. The English Lite text is about 3,900 characters and the Indonesian Lite text about 4,200; both exceed 1,500 characters. Select a few core rules that fit your account's limit.
 3. Click **Save**
 4. Every new chat uses these instructions
 
@@ -352,19 +369,18 @@ Project instructions apply inside the project; uploaded sources can provide refe
 
 ## Gemini (Google)
 
-### Gems (gemini.google.com)
+### Skills in the Gemini app (replacing Gems)
 
-Gems are custom Gemini personalities with system instructions.
+Since September 30, 2026, the Gemini app has skills, and Google says skills will replace Gems. Existing Gems will be converted automatically when Gems are removed. Skills work without a Google AI subscription.
 
-1. Go to [gemini.google.com](https://gemini.google.com)
-2. Left sidebar, **Gems**, **+ New Gem**
-3. In **Instructions**: paste `english/GEMINI.md`
-4. Name it (e.g., "Anti-Slop Writer"), add brief description
-5. **Save**
+1. Download a package from the [v4.2 release](https://gitlab.com/adenaufal/anti-slop-writing/-/releases/v4.2) and extract it (a `.skill` file is a ZIP). The extracted folder, such as `anti-slop-writing`, has `SKILL.md` in its main folder.
+2. Open [gemini.google.com](https://gemini.google.com) → **Customize** (or **More → Customize**) → **Skills**.
+3. Click **Create → Upload** and select that folder. You can select `SKILL.md` alone, but reference files are included only when uploaded with the skill.
+4. Review the skill and click **Create**. Call it with `/` in a chat, or let Gemini use it when relevant.
 
-Use that Gem whenever you want non-slop writing.
+To update reference files, upload the whole skill again. Source: [Create & manage skills for Gemini Apps](https://support.google.com/gemini/answer/17094296).
 
-Do not assume a fixed character limit. Check what your account accepts. If the full skill does not fit, add selected rules and attach the file as a source if the interface supports it.
+If your account still has Gems, paste `english/GEMINI.md` into **Instructions** for a new Gem. Check your account's limits; if the full skill does not fit, add selected rules and attach the file as a source where supported.
 
 ### Gemini API (developers)
 
@@ -383,11 +399,11 @@ response = client.models.generate_content(
 )
 ```
 
-Model ID: [Gemini API model catalog](https://ai.google.dev/gemini-api/docs/models).
+Model ID: [Gemini API model catalog](https://ai.google.dev/gemini-api/docs/models). Other models, including `gemini-4-argon`, are listed in the same catalog.
 
 ### Gemini in Workspace (Docs, Gmail, etc)
 
-No per-user system prompt currently available. Workaround: paste the skill at the start of each prompt.
+Google announced skills for the Gemini app and Workspace in September 2026 ([Workspace Updates](https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html)). Availability depends on your Workspace edition and admin settings. If skills are not available to you yet, paste selected rules at the start of each prompt.
 
 ---
 
@@ -398,7 +414,7 @@ No per-user system prompt currently available. Workaround: paste the skill at th
 GitHub Copilot Chat reads `.github/copilot-instructions.md`:
 
 ```bash
-git clone https://github.com/adenaufal/anti-slop-writing /tmp/anti-slop-writing
+git clone https://gitlab.com/adenaufal/anti-slop-writing.git /tmp/anti-slop-writing
 mkdir -p .github
 cp /tmp/anti-slop-writing/english/AGENTS.md .github/copilot-instructions.md
 ```
@@ -444,7 +460,7 @@ with open("english/system-prompt.md", encoding="utf-8") as f:
 
 client = OpenAI()
 response = client.chat.completions.create(
-    model="gpt-6-sol",
+    model="gpt-6.1-sol",
     messages=[
         {"role": "system", "content": sp},
         {"role": "user", "content": "Write a 500-word article on specialty coffee."}
@@ -452,7 +468,7 @@ response = client.chat.completions.create(
 )
 ```
 
-Model ID: [`gpt-6-sol` API docs](https://developers.openai.com/api/docs/models/gpt-6-sol).
+Model ID: [`gpt-6.1-sol` API docs](https://developers.openai.com/api/docs/models/gpt-6.1-sol).
 
 ### Anthropic API (Claude)
 
@@ -471,9 +487,9 @@ response = client.messages.create(
 )
 ```
 
-Model ID: [Claude Opus 5.5](https://www.anthropic.com/claude/opus).
+Model ID: [Claude Opus 5.5](https://www.anthropic.com/claude/opus). For lower cost, use `claude-sonnet-5-5` or `claude-haiku-5-5`.
 
-### xAI API (Grok)
+### SpaceXSI (xAI) API (Grok)
 
 Use the `grok-4.7` model through the OpenAI-compatible client. Store your API key in the `XAI_API_KEY` environment variable; do not paste the key into code.
 
@@ -504,7 +520,7 @@ At the start of a chat, paste `english/SKILL-lite.md` as your writing instructio
 ### Ollama (local LLM)
 
 ```bash
-git clone https://github.com/adenaufal/anti-slop-writing /tmp/anti-slop-writing
+git clone https://gitlab.com/adenaufal/anti-slop-writing.git /tmp/anti-slop-writing
 
 cat > Modelfile <<EOF
 FROM llama3.2
@@ -540,14 +556,14 @@ Look for **System Prompt** or **Character Card** field. Paste `system-prompt.md`
 
 ### Claude.ai Web
 
-1. Download the Full or Lite package for your language from [Release v4.1](https://github.com/adenaufal/anti-slop-writing/releases/tag/v4.1).
+1. Download the Full or Lite package for your language from [Release v4.2](https://gitlab.com/adenaufal/anti-slop-writing/-/releases/v4.2).
 2. In Claude.ai, open **Customize → Skills → + Create skill → Upload a skill**, upload the package, and enable it. If the uploader accepts only `.zip`, rename the `.skill` extension to `.zip` without unpacking it.
 3. Follow [Claude's official guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude) to enable the required features. Once the skill is enabled, ask Claude to write or edit your text.
 
 ### Claude Code
 
 ```bash
-git clone https://github.com/adenaufal/anti-slop-writing anti-slop-writing
+git clone https://gitlab.com/adenaufal/anti-slop-writing.git anti-slop-writing
 mkdir -p ~/.claude/skills/anti-slop-writing
 cp -R anti-slop-writing/english/. ~/.claude/skills/anti-slop-writing/
 ```

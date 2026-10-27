@@ -5,7 +5,7 @@ description: Versi ringkas untuk platform dengan batas karakter ketat (ChatGPT C
 
 # Anti-Slop ID (Lite)
 
-**Versi 4.1, 27 September 2026.** Catatan model yang diperiksa pada v4.0 tetap historis di [references/model-coverage.md](references/model-coverage.md); jangan simpulkan sidik jari bahasa dari daftar rilis.
+**Versi 4.2, 27 Oktober 2026.** Catatan rilis model sampai 27 Oktober 2026 dan ringkasan studi pola khas tiap model ada di [references/model-coverage.md](references/model-coverage.md). Pakai pola itu sebagai bahan tinjauan.
 
 Tulis Bahasa Indonesia yang jelas, spesifik, dan sesuai konteks serta suara penulis.
 
@@ -21,9 +21,10 @@ Pilih satu register yang sesuai. Pergeseran hanya bila cocok dengan audiens dan 
 
 ## Tinjau Menurut Konteks
 
-1. Tinjau em/en dash, pembuka umum, buzzword, atribusi samar, dan penutup berulang. Revisi hanya bila mengaburkan maksud atau tidak cocok dengan format.
+1. Tinjau pembuka umum, buzzword, atribusi samar, dan penutup berulang. Revisi hanya bila mengaburkan maksud atau tidak cocok dengan format. Pilih tanda baca menurut fungsi; jangan menghapus semua dash secara mekanis.
 2. Kata seperti *menyoroti*, *inovatif*, atau *secara keseluruhan* boleh dipertahankan jika maknanya tepat dan konteks memerlukannya.
 3. Jangan memotong klausa partisipatif atau pasangan retoris sebelum memastikan informasi dan hubungan logisnya tetap ada.
+4. Tinjau bingkai korektif ("X sebaiknya dipahami sebagai Y, bukan Z", "hal ini tidak membuktikan bahwa"), penanda "hal ini penting karena", janji "tanpa mengorbankan", dan relasi samar "terkait dengan". Pertahankan batasan hanya bila pembaca bisa salah tangkap tanpanya.
 
 ## Pegangan Menulis
 

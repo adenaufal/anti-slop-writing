@@ -14,7 +14,7 @@ Align with, bolstered, crucial, emphasizing, enhance, enduring, fostering, highl
 Emphasizing, enhance, highlighting, showcasing, plus words associated with notability/attribution emphasis
 
 ### v4.0 cross-model review (September 27, 2026)
-Apply these preferences to drafts from ChatGPT, Claude, Gemini, and Grok when wording is vague or repetitive. Release documentation does not establish vocabulary frequency ratios for the current models; see [model coverage and evidence](model-coverage.md).
+Apply these preferences to drafts from ChatGPT, Claude, Gemini, and Grok when wording is vague or repetitive. Release documentation gives no vocabulary frequency ratios; measured rates from 2026 studies are summarized in [model coverage and evidence](model-coverage.md).
 
 **Possible padding:** ensuring, ensures, highlights, supports, reflects, plays a role in, contributes to. Keep the verb when it describes a real action; otherwise name the action.
 
@@ -31,6 +31,29 @@ Apply these preferences to drafts from ChatGPT, Claude, Gemini, and Grok when wo
 **Closers:** "one thing is clear", "the key takeaway", "at the end of the day", "as X continues to evolve"
 
 Presence or absence of a word or punctuation mark does not establish authorship. Do not extrapolate a legacy model's alleged habits to a newer release.
+
+### v4.2 additions (October 27, 2026)
+Drawn from Graphite's 2026 tell studies and the October 2026 revision of Wikipedia's "Signs of AI writing." The measured rates come from English web articles; see [model coverage and evidence](model-coverage.md) for sources and limits.
+
+**Corrective framing:** rather than, not simply, not just, need not, does not establish, should be treated as, should not be confused with. Keep a limit the reader needs and state it once.
+
+**Importance flags:** matters because, this distinction matters, matters more than.
+
+**Tradeoff-free promises:** without sacrificing, without losing, without compromising, without requiring.
+
+**Contrast frames:** less like a ___ and more like ___, less X more Y, is not just a ___ it is ___, instead it is.
+
+**Vague connection:** associated with, in connection with, connected to/with.
+
+**Rating words and intensifiers:** dependable, practical, meaningful, deliberate, measured, steady, genuinely, incredibly, absolutely, entirely, highly, drastically, enormously, immense, every single, single most, arguably the most.
+
+**Transitions and helper wording:** together these, another dimension, looking ahead, what comes next, furthermore, additionally, can help you, is especially helpful, makes it easier, helps you avoid.
+
+**Stock phrases (Gemini 4 Argon test articles):** fast-paced world, half the battle, bridges the gap, crystal clear, heavy lifting, gold standard.
+
+**Mannered prose:** a metaphor where a literal phrase exists ("a dial worth turning" for "a parameter worth varying"; "earns its keep" for "still matters").
+
+**Indonesian adaptations (not yet measured):** "X sebaiknya dipahami sebagai Y, bukan Z", "alih-alih", "tidak membuktikan bahwa", "hal ini penting karena", "tanpa mengorbankan", "terkait dengan", "di dunia yang serba cepat ini", "menjembatani kesenjangan", "standar emas". The Indonesian SKILL.md vocabulary section gives repair guidance for each group.
 
 ## Terms and Phrases to Review by Category
 

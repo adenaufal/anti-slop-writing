@@ -1,6 +1,6 @@
 # anti-slop-writing
 
-**v4.1 · September 27, 2026**
+**v4.2 · October 27, 2026**
 
 [Bahasa Indonesia](README.md)
 
@@ -14,20 +14,20 @@ Choose a language and size. For most people, choose **Full** if your platform ca
 
 | Package | Bahasa Indonesia | English |
 |---|---|---|
-| Full | [Download `.skill`](https://github.com/adenaufal/anti-slop-writing/releases/download/v4.1/anti-slop-writing-id.skill) · [View SKILL.md](indonesian/SKILL.md) | [Download `.skill`](https://github.com/adenaufal/anti-slop-writing/releases/download/v4.1/anti-slop-writing-en.skill) · [View SKILL.md](english/SKILL.md) |
-| Lite | [Download `.skill`](https://github.com/adenaufal/anti-slop-writing/releases/download/v4.1/anti-slop-writing-id-lite.skill) · [View Lite text](indonesian/SKILL-lite.md) | [Download `.skill`](https://github.com/adenaufal/anti-slop-writing/releases/download/v4.1/anti-slop-writing-en-lite.skill) · [View Lite text](english/SKILL-lite.md) |
+| Full | [Download `.skill`](https://gitlab.com/adenaufal/anti-slop-writing/-/releases/v4.2/downloads/anti-slop-writing-id.skill) · [View SKILL.md](indonesian/SKILL.md) | [Download `.skill`](https://gitlab.com/adenaufal/anti-slop-writing/-/releases/v4.2/downloads/anti-slop-writing-en.skill) · [View SKILL.md](english/SKILL.md) |
+| Lite | [Download `.skill`](https://gitlab.com/adenaufal/anti-slop-writing/-/releases/v4.2/downloads/anti-slop-writing-id-lite.skill) · [View Lite text](indonesian/SKILL-lite.md) | [Download `.skill`](https://gitlab.com/adenaufal/anti-slop-writing/-/releases/v4.2/downloads/anti-slop-writing-en-lite.skill) · [View Lite text](english/SKILL-lite.md) |
 
-See the changes and all packages in the [v4.1 release](https://github.com/adenaufal/anti-slop-writing/releases/tag/v4.1).
+See the changes and all packages in the [v4.2 release](https://gitlab.com/adenaufal/anti-slop-writing/-/releases/v4.2).
 
 ## Choose Full or Lite
 
 | | Full | Lite |
 |---|---|---|
 | Includes | Complete guide and language-specific references | Core guidance in a shorter form |
-| Suited to | Skill imports, projects, Gems, or instructions that support reference files | Pasting into a chat or a smaller instruction field |
+| Suited to | Skill imports (Claude, Gemini, ChatGPT), projects, or instructions that support reference files | Pasting into a chat or a smaller instruction field |
 | Keep in mind | Longer; file support and limits depend on the platform | Can still exceed some field limits; select and paste what fits |
 
-Not every chat accepts files or has a custom-instructions field. Projects and Gems also depend on the features and limits of your account. If unsure, paste the Lite text into the conversation you are using.
+Not every chat accepts files or has a custom-instructions field. Projects and skills also depend on the features and limits of your account. If unsure, paste the Lite text into the conversation you are using.
 
 ## Start without installing
 
@@ -39,7 +39,7 @@ Ready-to-use prompt:
 
 > Use the writing guide above to edit this draft. Preserve its facts, meaning, level of certainty, and the writer's voice. Change only what makes it less clear or natural.
 
-If you use Claude.ai, download a package from the table and follow [Claude's official instructions for importing a skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude). A `.skill` package is a ZIP archive; if the uploader accepts only `.zip`, change the file extension to `.zip` without extracting or repacking it. Other platforms may use a different import process or may not support skill imports.
+If you use Claude.ai, download a package from the table and follow [Claude's official instructions for importing a skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude). A `.skill` package is a ZIP archive; if the uploader accepts only `.zip`, change the file extension to `.zip` without extracting or repacking it. The Gemini app and ChatGPT (Business, Enterprise, Healthcare, Edu) now accept skill uploads too; see the [installation guide](INSTALL.md). Other platforms may use a different import process or may not support skill imports.
 
 ## Editing example
 
@@ -51,12 +51,15 @@ Constructed editorial exercise. Source facts: only the trial is delayed; the lau
 
 “Has not been” remains part of the meaning. Changing it to “the launch will not be cancelled” would add a promise absent from the source.
 
-## What's new in v4.1
+## What's new in v4.2
 
-- Adds language-editing guidance and examples for English and Bahasa Indonesia.
-- Clarifies checks for actors, references, chronology, causation, and the scope of words such as “only,” “not yet,” and “may.”
-- Preserves the writer's voice: revise the parts that need work; do not automatically formalize casual writing or add slang to formal writing.
-- Aligns Full, Lite, and adapters; constructed examples have been reviewed for factual drift.
+- Model coverage now runs through October 27, 2026: GPT-6.1 Sol and Terra, GPT-6 for all ChatGPT Chat users, Claude Sonnet 5.5 and Haiku 5.5, and Gemini 4 Argon. Grok 4.7 is still the latest text release; xAI's documentation now uses the name SpaceXSI.
+- New review prompts from Graphite's 2026 tell studies and the October 2026 revision of Wikipedia's "Signs of AI writing": corrective framing ("should be treated as X rather than Y"), importance flags ("matters because"), tradeoff-free promises ("without sacrificing"), vague connection ("associated with"), rating words, stock phrases, and mannered prose.
+- The dash rule now asks for punctuation chosen by function. Current models rarely use em dashes, so stripping every dash no longer helps.
+- Installation steps for skills in the Gemini app (replacing Gems) and in ChatGPT.
+- The public repository and release packages now live on GitLab.
+
+Earlier changes are recorded in the [release tags](https://gitlab.com/adenaufal/anti-slop-writing/-/tags) and commit history.
 
 ## For technical users
 
@@ -81,21 +84,23 @@ For the `AGENTS.md`, `GEMINI.md`, and `system-prompt.md` adapters, follow the [p
 
 - `english/` and `indonesian/`: Full and Lite skills, adapters, and language references.
 - `*/references/language-editing.md`: language-editing route and examples.
-- `*/references/model-coverage.md`: historical model release notes and sources.
-- `evaluations/`: synthetic scenarios, outputs, and the v4.1 evaluation record.
+- `*/references/model-coverage.md`: dated model release notes, sources, and a summary of measured tell studies.
+- `evaluations/`: v4.1 synthetic scenarios and outputs, plus the v4.2 research and validation record.
 - `scripts/build_skills.py`: validates sources and builds or checks the four packages.
 
 Build packages with `python scripts/build_skills.py`. Check existing packages without rewriting them with `python scripts/build_skills.py --check`.
 
 ## Evaluation limits
 
-The [v4.1 evaluation record](evaluations/v4.1.md) covers 8 scenarios (4 per language) and 16 Full/Lite outputs from `gpt-6-luna` at medium reasoning. This is a small check of the instructions, not a benchmark of all providers or models. The guide cannot guarantee detector results, and detectors cannot reliably establish authorship. Model coverage in the [reference](english/references/model-coverage.md) is the v4.0 release history, not a v4.1 evaluation.
+The [v4.2 record](evaluations/v4.2.md) lists the research sources and package checks for this release; no new model generations were run. The latest behavioral test remains the [v4.1 evaluation](evaluations/v4.1.md): 8 scenarios (4 per language) and 16 Full/Lite outputs from `gpt-6-luna` at medium reasoning. This is a small check of the instructions, not a benchmark of all providers or models. The guide cannot guarantee detector results, and detectors cannot reliably establish authorship. The tell rates in the [model reference](english/references/model-coverage.md) come from third-party studies of English-language articles.
 
 ## Sources and credits
 
 - Language guidance: [English](english/references/language-editing.md) · [Bahasa Indonesia](indonesian/references/language-editing.md)
-- Historical model notes: [releases, dates, and sources](english/references/model-coverage.md)
+- Model notes: [releases, dates, sources, and tell studies](english/references/model-coverage.md)
 - [Wikipedia: Signs of AI Writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)
+- Graphite (2026), [AI Tells](https://graphite.io/five-percent/research/ai-tells), with updates for [Opus 5.5](https://graphite.io/five-percent/research/ai-tells-opus-5-5-update) and [Gemini 4 Argon](https://graphite.io/five-percent/research/ai-tells-gemini-4-argon-update)
+- Anthropic, [Prompting Claude Fable 5.1](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-1) (definition of mannered prose)
 - Kobak et al. (2024), [Delving into LLM-assisted writing](https://arxiv.org/abs/2406.07016)
 - [@mkbijaksana](https://x.com/mkbijaksana/status/2027714311330627877) · Wikipedia [WikiProject AI Cleanup](https://en.wikipedia.org/wiki/Wikipedia:WikiProject_AI_Cleanup)
 

@@ -127,7 +127,7 @@ An em dash can become distracting when it replaces a comma, parenthesis, or peri
 **More direct alternative:**
 > The article follows WP:V, WP:RS, and WP:BLP, and each claim has multiple sources.
 
-Rule: Use the punctuation that fits the requested style. The project vocabulary preference avoids em dashes; do not treat punctuation as proof of authorship.
+Rule: Use the punctuation that fits the requested style and the sentence. Replace dashes that crowd a passage, and keep an occasional dash where it reads best. Several current models use far fewer em dashes than human writers (see [model coverage and evidence](model-coverage.md)), so removing every dash is no improvement in itself.
 
 ## 10. Vertical Lists with Bold Inline Headers
 
@@ -165,6 +165,30 @@ Mechanically bolding every key term, proper noun, or concept.
 > A leveraged buyout uses debt to let a private equity firm control a business; the company's assets and future cash flows secure the loans.
 
 Rule: Bold sparingly. In most prose, bold nothing at all.
+
+## 13. Reflexive Corrective Framing
+
+A disclaimer about how to read a source can help once. Attached to every claim, it buries the finding.
+
+**Formulaic example (constructed):**
+> The mural is associated with the 1998 protests, but this link should be treated as local tradition rather than documented history. The available records do not establish who painted it.
+
+**More direct alternative:**
+> Local tradition links the mural to the 1998 protests, but no record confirms the link or names the painter.
+
+Rule: State what the evidence shows, then give the limit a reader needs, once and next to the claim. Cut disclaimers that guard against readings nobody would make.
+
+## 14. Vague Connection ("Associated With")
+
+"Associated with" and "in connection with" can blur a relationship the source states plainly.
+
+**Formulaic example (constructed):**
+> From 2015 to 2019, Ana Rivera was associated with the engineering faculty at Example University.
+
+**More direct alternative, if the source says Rivera taught there:**
+> From 2015 to 2019, Ana Rivera taught in the engineering faculty at Example University.
+
+Rule: Name the relationship the source gives. If the source itself only says "associated with," keep that wording or ask for the missing detail.
 
 ---
 
