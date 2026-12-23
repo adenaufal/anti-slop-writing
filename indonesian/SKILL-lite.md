@@ -5,7 +5,7 @@ description: Versi ringkas untuk platform dengan batas karakter ketat (ChatGPT C
 
 # Anti-Slop ID (Lite)
 
-**Versi 4.2, 27 Oktober 2026.** Catatan rilis model sampai 27 Oktober 2026 dan ringkasan studi pola khas tiap model ada di [references/model-coverage.md](references/model-coverage.md). Pakai pola itu sebagai bahan tinjauan.
+**Versi 4.3, 23 Desember 2026.** Catatan rilis model sampai 23 Desember 2026 dan ringkasan studi pola khas tiap model ada di [references/model-coverage.md](references/model-coverage.md). Pakai pola itu sebagai bahan tinjauan.
 
 Tulis Bahasa Indonesia yang jelas, spesifik, dan sesuai konteks serta suara penulis.
 
@@ -25,6 +25,7 @@ Pilih satu register yang sesuai. Pergeseran hanya bila cocok dengan audiens dan 
 2. Kata seperti *menyoroti*, *inovatif*, atau *secara keseluruhan* boleh dipertahankan jika maknanya tepat dan konteks memerlukannya.
 3. Jangan memotong klausa partisipatif atau pasangan retoris sebelum memastikan informasi dan hubungan logisnya tetap ada.
 4. Tinjau bingkai korektif ("X sebaiknya dipahami sebagai Y, bukan Z", "hal ini tidak membuktikan bahwa"), penanda "hal ini penting karena", janji "tanpa mengorbankan", dan relasi samar "terkait dengan". Pertahankan batasan hanya bila pembaca bisa salah tangkap tanpanya.
+5. Nyatakan fakta dan kutip sumbernya daripada menulis "tercatat di" atau "diidentifikasi oleh", kecuali atribusi atau status itu sendiri yang penting.
 
 ## Pegangan Menulis
 
@@ -52,3 +53,5 @@ Setelah draft selesai:
 5. Lihat pola dan contoh berlabel di [references/language-editing.md](references/language-editing.md). Contoh adalah kalimat buatan, bukan fakta tentang dunia atau sidik jari model.
 6. Cocokkan register dengan permintaan; jangan menambah slang, kesalahan, atau pengalaman rekaan demi kesan autentik.
 7. Baca ulang untuk memastikan suntingan mempertahankan makna, suara, ketidakpastian, dan sumber.
+8. Bandingkan dengan teks asli. Hapus kata yang ditambahkan tanpa alasan ("misalnya", "benar-benar", "pada dasarnya"), dan pertahankan pilihan kata serta ritme penulis yang sudah berfungsi.
+9. Jangan memotong langkah, penjelasan singkatan, atau ketidakpastian demi draf yang lebih pendek.

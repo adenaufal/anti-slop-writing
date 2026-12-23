@@ -55,6 +55,23 @@ Drawn from Graphite's 2026 tell studies and the October 2026 revision of Wikiped
 
 **Indonesian adaptations (not yet measured):** "X sebaiknya dipahami sebagai Y, bukan Z", "alih-alih", "tidak membuktikan bahwa", "hal ini penting karena", "tanpa mengorbankan", "terkait dengan", "di dunia yang serba cepat ini", "menjembatani kesenjangan", "standar emas". The Indonesian SKILL.md vocabulary section gives repair guidance for each group.
 
+### v4.3 additions (December 23, 2026)
+Drawn from the November and December 2026 studies, the December 2026 Wikipedia revision, and Graphite's October 2026 Opus 5.5 update ("this matters," "why [X] matters"). See [model coverage and evidence](model-coverage.md) for sources and limits. The measured rates come from English text.
+
+**Words that rewriting tends to add:** for instance, genuinely, roughly, plenty of, essentially. Remove the ones the original did not have unless they add meaning. Check "honestly," "truly," and "simply" the same way.
+
+**Source-listing phrases:** is listed in, was identified by [source] as, their professional profile lists. State the fact and cite the source unless the attribution matters.
+
+**Influence claims:** has shaped discussions about, has shaped debate about, forms part of the wider. Say who was influenced and what changed.
+
+**Importance and corrective wording:** this matters, why [X] matters, should be distinguished from.
+
+**Promotional adjectives:** Wikipedia's guide now treats promotional tone as a historical sign (2023 to 2025). The promotional lists below remain useful for clarity.
+
+**Indonesian adaptations (not yet measured):** "misalnya", "benar-benar", "kurang lebih", "pada dasarnya", "sejujurnya" added during a rewrite; "tercatat di", "diidentifikasi oleh [sumber] sebagai", "telah membentuk diskusi tentang".
+
+**Indonesian connectors (small 2026 study):** "selain itu", "oleh karena itu", "dengan demikian", "hal ini menunjukkan bahwa". A comparison of 30 human and 30 AI academic texts found these up to three times as often in the AI texts. It tested older models; see [model coverage](model-coverage.md).
+
 ## Terms and Phrases to Review by Category
 
 ### Significance Puffers

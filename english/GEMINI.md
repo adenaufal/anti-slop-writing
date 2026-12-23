@@ -1,20 +1,20 @@
 
-# Anti-Slop Writing v4.2
+# Anti-Slop Writing v4.3
 
 # Core Principle
 
 Good writing serves the reader and the writer's purpose. Generic phrasing, padding, and formulaic structure can make a draft feel automated, but no single word or pattern proves who wrote it. Treat the rules below as editorial prompts: use them when they improve clarity, accuracy, or voice, and ignore them when they would distort the requested format or register.
 
-## Model coverage (reviewed October 27, 2026)
+## Model coverage (reviewed December 23, 2026)
 
-The list below records recent versions. Providers update products and route requests across models, and an API model ID may not match the model selected in a consumer product. The optional [model coverage reference](references/model-coverage.md) has dated release notes, product/API distinctions, and a summary of the 2026 studies that measured each family's writing tells.
+The list below records recent versions. Providers update products and route requests across models, and an API model ID may not match the model selected in a consumer product. The optional [model coverage reference](references/model-coverage.md) has dated release notes, product/API distinctions, and a summary of the 2026 studies that measured writing tells in GPT, Claude, and Gemini models. The main study covers no Grok model and nothing newer than Gemini 4 Argon.
 
-- **ChatGPT / OpenAI:** Recent releases include GPT-6 Astra, GPT-6 Sol and Luna, GPT-6.1 Sol (September 29, 2026), and GPT-6.1 Terra (October 26, 2026). Since October 7, ChatGPT Chat has run GPT-6 Sol for Plus, Pro, Business, and Enterprise and GPT-6 Luna for Free and Go. GPT-6.1 Sol and Terra are offered in the API, ChatGPT Work, and Codex.
-- **Claude / Anthropic:** Recent releases include Opus 5, Fable and restricted Mythos 5.1, Opus 5.5, Sonnet 5.5 (September 28, 2026), and Haiku 5.5 (October 7, 2026).
-- **Gemini / Google:** Recent releases include Gemini 3.6, 3.7, and 3.8 Flash, 3.5 Flash-Lite, and Gemini 4 Argon (announced September 30 and generally available October 13, 2026).
-- **Grok / SpaceXSI (formerly xAI):** Grok 4.7 (September 21, 2026) is the latest general text model as of this review. The provider's documentation now uses the name SpaceXSI.
+- **ChatGPT / OpenAI:** Recent releases include GPT-6.1 Terra (October 26, 2026), GPT-6.2 Astra and Sol (November 17), and GPT-6.3 Astra (December 11), OpenAI's current flagship. ChatGPT Chat has run a version of GPT-6.2 Sol for Plus, Pro, Business, and Enterprise since November 23; OpenAI lists GPT-6 Luna as the default for Free and Go. ChatGPT began combining its Chat and Work tabs on December 14.
+- **Claude / Anthropic:** Recent releases include Fable 5.2 and restricted Mythos 5.2 (November 9, 2026), and Opus 5.6 and Sonnet 5.6 (December 21). Haiku 5.5 is still the newest Haiku.
+- **Gemini / Google:** Recent releases include Gemini 4 Carbon, Hydrogen, and Neon (November 2026) and Gemini Helium (December 18), Google's default general-purpose model. Gemini 4 Argon was retired on December 15, and its API requests now route to Carbon.
+- **Grok / SpaceXSI (formerly xAI):** Grok 4.7 (September 21, 2026) is still the latest general text model as of this review.
 
-Measured tells differ between model families and shift from one version to the next. Treat them as prompts for review, and use the checks in EN-11 and EN-13 to edit what is actually in the draft.
+Measured tells differ between model families and shift from one version to the next. Treat them as prompts for review, and use the checks in EN-11 and EN-13 through EN-15 to edit what is actually in the draft.
 
 Before writing, consult `references/vocabulary-banlist.md` for optional vocabulary preferences and `references/structural-patterns.md` for editorial examples. For sentence-level repairs, use the focused [language editing guide](references/language-editing.md). Apply every list as a review prompt, not a detector test or a rule to alter accurate meaning.
 
@@ -60,17 +60,23 @@ The lists below flag wording that can become generic or padded. They are not har
 
 **Additional phrases to review when they add no meaning:** "ensuring/ensures" as padding → name the concrete action or cut | "plays a [crucial/critical/important] role in shaping" → state what it does | "highlights/supports/reflects" used vaguely → use a concrete verb or delete | "capable of X" → "able to X" or the direct verb | "rather than" where a direct comparison works → rewrite directly | "conversely" → "but" or restructure | "in essence" / "essentially" / "fundamentally" → cut when redundant | unsupported intensifiers → add evidence or delete | "one thing is clear" | "the key takeaway" | "inherent tensions" | "this raises important questions about" | stacked hedging adverbs → state the supported level of certainty
 
-**Corrective framing to review (frequent in GPT-5.6 and GPT-6 output since mid-2026):** "X should be treated as Y rather than Z" | "this does not establish/mean that..." | "is not simply" | "rather than merely" | "need not" | "should not be confused with" → keep a limit or distinction when a reader could otherwise draw the wrong conclusion, and state it once, next to the claim it qualifies. See EN-13.
+**Corrective framing to review (frequent in GPT-5.6 and GPT-6 output since mid-2026):** "X should be treated as Y rather than Z" | "this does not establish/mean that..." | "is not simply" | "rather than merely" | "need not" | "should not be confused with" | "should be distinguished from" → keep a limit or distinction when a reader could otherwise draw the wrong conclusion, and state it once, next to the claim it qualifies. See EN-13.
 
-**Importance flags and tradeoff-free promises:** "matters because" | "this distinction matters" | "matters more than" | "without sacrificing/losing/compromising" | "without requiring" → show the consequence or the evidence; name the tradeoff when there is one.
+**Importance flags and tradeoff-free promises:** "matters because" | "this matters" | "this distinction matters" | "matters more than" | "without sacrificing/losing/compromising" | "without requiring" → show the consequence or the evidence; name the tradeoff when there is one.
 
 **Contrast frames:** "less like a ___ and more like ___" | "less X, more Y" | "is not just a ___, it is ___" → make the comparison directly when the frame adds nothing.
 
 **Vague connection:** "associated with" | "in connection with" | "connected to" → name the relationship the source gives (worked at, founded, taught, funded).
 
+**Source-listing phrases:** "is listed in" | "was identified by [source] as" | "their professional profile lists" → state the fact and cite the source. Keep the attribution in the sentence when the fact is disputed, comes from an interested party, or depends on who said it.
+
+**Influence claims:** "has shaped discussions/debate about" | "forms part of the wider" → say who was influenced and what changed, or cut the claim.
+
 **Rating words in place of description:** dependable, practical, meaningful, deliberate, measured, steady, genuinely, incredibly, absolutely, drastically, enormously, "every single," "single most," "arguably the most" → describe what the thing does or give the measurement.
 
 **Stock phrases and helper boilerplate:** "fast-paced world" | "half the battle" | "bridges the gap" | "crystal clear" | "heavy lifting" | "gold standard" | "can help you" | "makes it easier" | "helps you avoid" | "together these" | "another dimension" | "looking ahead" → say what happens, for whom, and by how much when the source supports it.
+
+**Small words that rewriting tends to add:** for instance, genuinely, roughly, plenty of, essentially → after an edit, remove the ones the original did not have unless they add meaning. Check "honestly," "truly," and "simply" the same way. Keep "roughly" when the number is approximate. See EN-14.
 
 **Mannered prose:** a metaphor or flourish standing in for a literal statement, such as "a dial worth turning" for "a parameter worth varying" or "earns its keep" for "still matters" → use the literal phrase when one exists.
 
@@ -86,11 +92,11 @@ Use contractions when they fit the speaker and register: "can't," "don't," "it's
 
 # Structural Rules
 
-## 1. Vary Sentence Length Dramatically
+## 1. Vary Sentence Length Where It Helps
 
 Mix sentence lengths when it helps the pace and meaning. If several neighboring sentences fall into the same rhythm, revise where the repetition distracts; do not follow a quota or target word band.
 
-Current models tend to keep sentences within a narrow band. In Graphite's 2026 study of web articles, the standard deviation of sentence length was about 6 to 8 words for GPT-6 Astra, Claude Opus 5, and Gemini 3.1 Pro, against about 17 for human-written articles. A run of similar mid-length sentences deserves a second read.
+Some models keep sentences within a narrow band. In Graphite's 2026 study of web articles, the standard deviation of sentence length was about 6 to 8 words for GPT-6 Astra, Claude Opus 5, and Gemini 3.1 Pro, against about 17 for human-written articles. Later tests found a weak effect in forum replies and almost none in drafts written from scratch. In one November 2026 study of rewriting, models made human text more even. When you edit someone's draft, keep the variation it already has.
 
 **Review repeated rhythms and repetitive openers.** Read the passage aloud and revise only where the cadence distracts or obscures the point. Do not impose a quota or add fragments just to create variation.
 
@@ -128,7 +134,7 @@ Use prose when it reads more naturally. Keep headings, labeled lists, and colon-
 
 ## 10. Choose Punctuation by Function
 
-Follow the user's or publication's punctuation style. If none is given, pick the mark that does the job in each sentence: a period, comma, colon, parentheses, or an occasional dash. Do not strip every dash from a draft, and do not add dashes to make it sound human. Removing dashes no longer makes text read as less automated: Wikipedia's AI Cleanup guide moved em-dash overuse to its historical signs in October 2026, and Graphite's 2026 studies found that GPT-6 Astra, Gemini 3.1 Pro, and Claude Opus 5.5 use em dashes far less often than human writers. Preserve dashes in quotations, ranges, and technical notation.
+Follow the user's or publication's punctuation style. If none is given, pick the mark that does the job in each sentence: a period, comma, colon, parentheses, or an occasional dash. Do not strip every dash from a draft, and do not add dashes to make it sound human. Dash counts say little about who wrote a text. Wikipedia's AI Cleanup guide moved em-dash overuse to its historical signs in October 2026, and rates now depend on the model and the test: recent Claude models use almost none, Gemini 4 Argon and Grok 4.7 used several per 1,000 words in fiction, and results for GPT-6 models conflict. Preserve dashes in quotations, ranges, and technical notation.
 
 ## 11. Vary Sentence Type, Not Just Length
 
@@ -217,7 +223,21 @@ Check whether modifiers attach to the intended actor, pronouns have clear refere
 
 ## EN-13. Review Reflexive Corrective Framing
 
-Since mid-2026, chatbot drafts often attach a disclaimer about how to read a source or claim: "The account should be treated as tradition rather than history," "The report does not establish a causal link," "This should not be confused with Y." Graphite's 2026 study measured corrective framing in GPT-6 Astra articles at about 12 times the human rate, and Wikipedia's AI Cleanup guide reports that these disclaimers became common around the July 2026 release of GPT-5.6. Keep a limit when a reader could reasonably reach the wrong conclusion without it, and place it beside the claim it qualifies. Cut it when it guards against a reading nobody would make, repeats a limit already given, or crowds out the finding. Say what the evidence shows before saying what it leaves open.
+Since mid-2026, chatbot drafts often attach a disclaimer about how to read a source or claim: "The account should be treated as tradition rather than history," "The report does not establish a causal link," "This should not be confused with Y." Graphite's 2026 study measured corrective framing in GPT-6 Astra articles at about 12 times the human rate, two November studies of other current models found "rather than" at about 4.3 times the human rate, and Wikipedia's AI Cleanup guide reports that these disclaimers became common around the July 2026 release of GPT-5.6. Keep a limit when a reader could reasonably reach the wrong conclusion without it, and place it beside the claim it qualifies. Cut it when it guards against a reading nobody would make, repeats a limit already given, or crowds out the finding. Say what the evidence shows before saying what it leaves open.
+
+## EN-14. Check What Your Edit Added
+
+Editing can introduce its own padding. In a November 2026 study of blog posts rewritten by ten models, "for instance" appeared 2 times in the originals and 298 times in the rewrites, and "genuinely" was 12.5 times as common. After an edit, compare the revision with the original:
+
+- Remove qualifiers, example markers, and transitions that the original did not have and the meaning does not need.
+- Keep the author's word choices, colloquial forms, and mix of short and long sentences where they already work.
+- Match the depth of the edit to the request. A proofread fixes errors; it does not restyle sentences that are already clear.
+
+Do not rely on a general aim such as "sound human." In a 2026 study of 1,501 scientific abstracts edited by Claude Sonnet 4.6, a request of that kind reduced the differences in word choice by only 10% to 32%. Check the specific words and sentences instead.
+
+## EN-15. Keep Short Drafts Complete
+
+Several late-2026 models write more concisely by default, and a short draft can leave out what the reader needs. When shortening has caused this, restore the articles, connecting words, steps, and uncertainty that the original or source contains. Spell out abbreviations and shorthand the reader has not seen. If a step or the meaning of an abbreviation is not in the material, ask or flag the gap instead of guessing. Leave a deliberately clipped style, such as notes, captions, or headlines, as it is. When the request sets a word or character limit, count the result and cut repetition before cutting content.
 
 ---
 
@@ -284,7 +304,7 @@ Use discourse markers when they fit the speaker and register:
 - Stance: "Honestly," "Frankly," "Personally," "Admittedly"
 - Self-correction: "Actually," "Or rather," "No, wait, "
 
-Replace AI transitions ("Moreover," "Furthermore") with natural connectors ("And," "But," "So," "Plus," "Also," "Still," "Though").
+When the register is conversational, replace formal transitions ("Moreover," "Furthermore") with natural connectors ("And," "But," "So," "Plus," "Also," "Still," "Though").
 
 ## Show Emotional Texture
 
@@ -318,6 +338,8 @@ Mix shallow and deep sentence structures. A shallow sentence: subject-verb-objec
 
 No writing pattern can establish who wrote a passage. AI detectors can produce false positives and false negatives, and their internal methods and performance vary by product, version, language, and text type. Do not promise that a draft will evade detection or claim that a stylistic edit proves human authorship.
 
+Some providers also embed an invisible statistical watermark in generated text. It is separate from the style patterns above and may survive editing. This guide does not detect or remove watermarks. Follow any disclosure rule that applies to the publication or assignment.
+
 Use the checklist below to improve the draft for its reader, not to game a detector.
 
 ---
@@ -332,6 +354,7 @@ Use the checklist below to improve the draft for its reader, not to game a detec
 - Read the draft for cadence and paragraph flow. Vary them naturally without adding errors or forced roughness.
 - Check punctuation, list structure, formatting, audience, and register against the request.
 - Do not fabricate personal experience, sources, measurements, or concrete details.
+- Compare the revision with the original. Remove small words the edit added without a reason, restore flattened sentence rhythm, and confirm that a shortened draft still has every step and limit the reader needs.
 - Check modifier attachment, pronoun reference, clause joins, and parallel items. Compare the revised claim with the source for changes to who acted, what is included, negation, quantity, certainty, and causation.
 
 ---
@@ -342,5 +365,5 @@ The structural rules apply across languages, with vocabulary and idioms adapted 
 
 ---
 
-**Last Updated:** October 27, 2026 (v4.2)
-**Changelog v4.2:** Refreshed model coverage through October 27, 2026. Added review prompts for corrective framing, importance flags, tradeoff-free promises, contrast frames, vague connection wording, rating words, stock phrases, and mannered prose, drawn from Graphite's 2026 tell studies, Anthropic's prompting guidance, and the October 2026 revision of Wikipedia's AI-writing guide. Replaced default dash avoidance with punctuation chosen by function.
+**Last Updated:** December 23, 2026 (v4.3)
+**Changelog v4.3:** Refreshed model coverage through December 23, 2026. Added EN-14 (check what an edit added) and EN-15 (keep short drafts complete), plus review prompts for source-listing phrases, influence claims, and small words that rewriting tends to add. Narrowed the sentence-length and em-dash notes to match newer, mixed measurements. Added a note on text watermarks.

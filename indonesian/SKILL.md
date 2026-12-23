@@ -5,7 +5,7 @@ description: Tulis dan sunting teks Bahasa Indonesia agar jelas, spesifik, alami
 
 # Prinsip Utama
 
-**Versi 4.2 (27 Oktober 2026):** Panduan lintas model. Catatan rilis model diperbarui sampai 27 Oktober 2026 di [`references/model-coverage.md`](references/model-coverage.md), bersama ringkasan studi 2026 yang mengukur pola khas tiap keluarga model. Gunakan pola itu sebagai bahan tinjauan saat menyunting.
+**Versi 4.3 (23 Desember 2026):** Panduan lintas model. Catatan rilis model diperbarui sampai 23 Desember 2026 di [`references/model-coverage.md`](references/model-coverage.md), bersama ringkasan studi 2026 yang mengukur pola khas model GPT, Claude, dan Gemini. Gunakan pola itu sebagai bahan tinjauan saat menyunting.
 
 Tulisan generik sering terasa aman, berulang, atau kurang terikat pada konteks. Revisi untuk memperjelas maksud, menambah detail yang memang tersedia, dan mempertahankan suara serta tujuan penulis. Jangan menganggap ketidaksempurnaan buatan sebagai bukti keaslian.
 
@@ -13,7 +13,7 @@ Panduan ini membantu menghasilkan tulisan yang jelas, spesifik, dan sesuai konte
 
 ## Aturan lintas model
 
-Tidak ada daftar ciri gaya yang berlaku pasti untuk semua versi atau semua jenis tugas. Studi 2026 menemukan pola khas yang terukur pada tiap keluarga model, tetapi pola itu bergeser antarversi dan berubah menurut prompt, pengaturan, dan konteks. Perlakukan pemeriksaan berikut sebagai **heuristik editorial**: cek apakah kalimat pembuka dan panjang kalimat terlalu berulang; apakah draf memakai kontras, daftar, transisi, atau ringkasan yang sama berulang kali; dan apakah kata-kata abstrak menggantikan fakta atau tindakan. Ubah hanya bagian yang mengganggu kejelasan, akurasi, atau suara yang diminta.
+Tidak ada daftar ciri gaya yang berlaku pasti untuk semua versi atau semua jenis tugas. Studi 2026 menemukan pola khas yang terukur pada model GPT, Claude, dan Gemini, tetapi pola itu bergeser antarversi dan berubah menurut prompt, pengaturan, dan konteks. Perlakukan pemeriksaan berikut sebagai **heuristik editorial**: cek apakah kalimat pembuka dan panjang kalimat terlalu berulang; apakah draf memakai kontras, daftar, transisi, atau ringkasan yang sama berulang kali; dan apakah kata-kata abstrak menggantikan fakta atau tindakan. Ubah hanya bagian yang mengganggu kejelasan, akurasi, atau suara yang diminta.
 
 Saat menyunting, gunakan `references/vocabulary-banlist.md` dan `references/structural-patterns.md` sebagai pemicu pemeriksaan, bukan larangan tanpa konteks. Untuk keputusan tata bahasa dan ejaan Indonesia, ikuti rute ringkas di [`references/language-editing.md`](references/language-editing.md).
 
@@ -57,7 +57,7 @@ Jaga register sesuai audiens. Pergeseran kecil boleh muncul jika memang cocok, t
 
 Ikuti gaya tanda baca dari pengguna atau penerbit. Jika tidak ada, pilih tanda baca menurut fungsinya dalam kalimat: titik, koma, titik dua, titik koma, tanda kurung, atau sesekali dash. Jangan menghapus semua dash secara mekanis, dan jangan menambahkan dash supaya tulisan terkesan manusiawi.
 
-Menghapus dash tidak lagi membuat draf terasa kurang otomatis. Pada Oktober 2026, panduan AI Cleanup Wikipedia memindahkan penggunaan em dash berlebihan ke daftar tanda historis (2022 sampai September 2026), dan studi Graphite 2026 menemukan GPT-6 Astra, Gemini 3.1 Pro, dan Claude Opus 5.5 memakai em dash jauh lebih jarang daripada penulis manusia. Draf yang semua jedanya berupa titik dan koma bisa terasa datar.
+Jumlah dash tidak banyak memberi petunjuk tentang siapa penulisnya. Pada Oktober 2026, panduan AI Cleanup Wikipedia memindahkan penggunaan em dash berlebihan ke daftar tanda historis (2022 sampai September 2026). Frekuensinya kini bergantung pada model dan pengujiannya: model Claude terbaru hampir tidak memakainya, Gemini 4 Argon dan Grok 4.7 memakai beberapa per 1.000 kata dalam fiksi, dan hasil untuk model GPT-6 saling bertentangan. Draf yang semua jedanya berupa titik dan koma bisa terasa datar.
 
 Jika dash dalam draf terlalu banyak atau tidak cocok untuk audiens, ganti dengan:
 - **Titik** (pecah jadi dua kalimat)
@@ -112,35 +112,41 @@ Daftar ini berisi pemicu editorial, bukan larangan gramatikal. Pertahankan kata 
 
 **Frasa yang sering terasa sebagai pengisi:** "memastikan" tanpa menjelaskan tindakan | "berperan penting dalam membentuk" | "mencerminkan / menunjukkan / mendukung" tanpa bukti atau makna yang jelas | "mampu untuk X" ketika kata kerja langsung cukup | "pada intinya" / "pada dasarnya" / "secara fundamental" | intensifier tanpa ukuran ("secara signifikan", "secara efektif", "semakin") | "satu hal yang pasti" / "satu hal yang jelas" | "intinya adalah" | "ketegangan inheren" | "ini memunculkan pertanyaan penting tentang" | tumpukan kata pembatas seperti "biasanya", "sering kali", "umumnya", "berpotensi", "terkadang". Pertahankan frasa yang diperlukan; sunting hanya jika fungsinya kabur atau berulang.
 
-**Bingkai korektif (marak sejak pertengahan 2026, terutama pada GPT-5.6 dan GPT-6):** "X sebaiknya dipahami sebagai Y, bukan Z" | "... alih-alih ..." | "hal ini tidak membuktikan/tidak berarti bahwa..." | "bukan sekadar" | "jangan disamakan dengan" → pertahankan batasan atau pembedaan bila pembaca bisa salah tangkap tanpanya; nyatakan sekali, di dekat klaim yang dibatasi.
+**Bingkai korektif (marak sejak pertengahan 2026, terutama pada GPT-5.6 dan GPT-6):** "X sebaiknya dipahami sebagai Y, bukan Z" | "... alih-alih ..." | "hal ini tidak membuktikan/tidak berarti bahwa..." | "bukan sekadar" | "jangan disamakan dengan" | "perlu dibedakan dari" → pertahankan batasan atau pembedaan bila pembaca bisa salah tangkap tanpanya; nyatakan sekali, di dekat klaim yang dibatasi.
 
 **Penanda pentingnya sesuatu dan janji tanpa kompromi:** "hal ini penting karena" | "perbedaan ini penting" | "tanpa mengorbankan" | "tanpa kehilangan" | "tanpa perlu" → tunjukkan akibat atau buktinya; sebutkan kompromi yang memang ada.
 
 **Relasi samar:** "terkait dengan" | "dikaitkan dengan" | "sehubungan dengan" → sebutkan hubungan yang diberikan sumber (bekerja di, mendirikan, mengajar, mendanai).
 
+**Frasa pencatat sumber:** "tercatat di" | "terdaftar dalam" | "diidentifikasi oleh [sumber] sebagai" → nyatakan faktanya dan kutip sumbernya. Pertahankan atribusi di dalam kalimat bila faktanya diperdebatkan, berasal dari pihak yang berkepentingan, atau bergantung pada siapa yang menyatakannya. Pertahankan juga bila status itu sendiri faktanya, misalnya "tercatat di Bursa Efek Indonesia".
+
+**Klaim pengaruh:** "telah membentuk diskusi tentang" | "menjadi bagian dari ... yang lebih luas" → sebutkan siapa yang terpengaruh dan apa yang berubah, atau hapus klaimnya.
+
 **Kata penilai yang menggantikan deskripsi:** andal, praktis, bermakna, cermat, benar-benar, drastis → jelaskan apa yang dilakukan atau beri ukurannya.
 
 **Frasa klise hasil terjemahan:** "di dunia yang serba cepat ini" | "menjembatani kesenjangan" | "standar emas" | "setengah dari perjuangan" → nyatakan apa yang terjadi, untuk siapa, dan seberapa besar bila sumber mendukung.
 
+**Kata kecil yang sering ditambahkan saat menulis ulang:** misalnya, benar-benar, kurang lebih, pada dasarnya, sejujurnya → setelah menyunting, hapus yang tidak ada di teks asli kecuali memang menambah makna. Pertahankan "kurang lebih" bila angkanya memang perkiraan.
+
 **Prosa bermanner (mannered prose):** metafora atau hiasan yang menggantikan pernyataan langsung, misalnya "kenop yang layak diputar" untuk "parameter yang layak diubah" → pakai frasa harfiah bila tersedia.
 
-Enam kelompok di atas diadaptasi dari pengukuran pada artikel berbahasa Inggris (lihat `references/model-coverage.md`). Padanan Indonesianya belum diukur, jadi tinjau menurut konteks.
+Kelompok dari bingkai korektif sampai prosa bermanner di atas diadaptasi dari sumber berbahasa Inggris: sebagian dari pengukuran, sebagian dari pengamatan editor di panduan AI Cleanup Wikipedia, seperti frasa pencatat sumber dan klaim pengaruh (lihat `references/model-coverage.md`). Padanan Indonesianya belum diukur, jadi tinjau menurut konteks. Untuk Bahasa Indonesia, satu studi kecil pada 2026 atas teks akademik menemukan "selain itu", "oleh karena itu", "dengan demikian", dan "hal ini menunjukkan bahwa" sampai tiga kali lebih sering di teks AI daripada di tulisan manusia; studi itu memakai model lama.
 
 ## Strategi Penggantian
 
 Pakai kata pendek yang umum bila maknanya tetap tepat. Jangan cuma cari sinonim; susun ulang kalimat agar menyampaikan maksud tanpa mengisi ruang.
 
-Di tier semi-formal dan informal, pakai kontraksi percakapan: "nggak" bukan "tidak", "udah" bukan "sudah", "gimana" bukan "bagaimana", "bikin" bukan "membuat", "emang" bukan "memang", "aja" bukan "saja". Di tier formal, pertahankan bentuk lengkap.
+Di tier semi-formal dan informal, pakai kontraksi percakapan: "nggak" bukan "tidak", "udah" bukan "sudah", "gimana" bukan "bagaimana", "bikin" bukan "membuat", "emang" bukan "memang", "aja" bukan "saja". Saat menyunting, pertahankan bentuk yang sudah dipilih penulis. Di tier formal, pertahankan bentuk lengkap.
 
 ---
 
 # Aturan Struktur
 
-## 1. Variasikan Panjang Kalimat Secara Dramatis
+## 1. Variasikan Panjang Kalimat Seperlunya
 
 Variasikan panjang dan struktur kalimat kalau itu membantu alur dan penekanan. Jangan memaksakan fragmen, kalimat panjang, atau pola selang-seling demi terlihat "manusia". Baca ulang untuk memastikan ritmenya enak dan maknanya tetap jelas.
 
-Model terbaru cenderung menjaga panjang kalimat dalam rentang sempit. Dalam studi Graphite 2026 atas artikel web berbahasa Inggris, simpangan baku panjang kalimat GPT-6 Astra, Claude Opus 5, dan Gemini 3.1 Pro sekitar 6 sampai 8 kata, sedangkan artikel tulisan manusia sekitar 17 kata. Deretan kalimat sedang yang panjangnya mirip layak dibaca ulang.
+Sebagian model menjaga panjang kalimat dalam rentang sempit. Dalam studi Graphite 2026 atas artikel web berbahasa Inggris, simpangan baku panjang kalimat GPT-6 Astra, Claude Opus 5, dan Gemini 3.1 Pro sekitar 6 sampai 8 kata, sedangkan artikel tulisan manusia sekitar 17 kata. Pengujian berikutnya menemukan efek yang lemah pada balasan forum dan hampir tidak ada pada draf dari nol. Dalam satu studi November 2026 tentang penulisan ulang, model membuat teks manusia lebih seragam. Saat menyunting draf orang lain, pertahankan variasi yang sudah ada.
 
 **Periksa pembuka kalimat.** Jika beberapa kalimat berdekatan memakai pembuka yang sama, variasikan bila perubahan itu membuat alur lebih enak dibaca.
 
@@ -256,11 +262,11 @@ Periksa apakah istilah dari instruksi diulang sampai terasa tidak alami. Ulangi 
 
 ---
 
-# Cakupan Model (diperiksa 27 Oktober 2026)
+# Cakupan Model (diperiksa 23 Desember 2026)
 
-Skill ini mendukung ChatGPT/OpenAI, Claude/Anthropic, Gemini/Google, dan Grok/SpaceXSI (sebelumnya xAI). Daftar versi serta tanggal rilis ada di [`references/model-coverage.md`](references/model-coverage.md) dan mencerminkan informasi yang diverifikasi sampai 27 Oktober 2026; ketersediaan dapat berbeda menurut produk, paket, wilayah, atau tahap rollout. Rilis terbaru yang tercatat: GPT-6.1 Sol dan GPT-6.1 Terra, Claude Sonnet 5.5 dan Haiku 5.5, Gemini 4 Argon, serta Grok 4.7.
+Skill ini mendukung ChatGPT/OpenAI, Claude/Anthropic, Gemini/Google, dan Grok/SpaceXSI (sebelumnya xAI). Daftar versi serta tanggal rilis ada di [`references/model-coverage.md`](references/model-coverage.md) dan mencerminkan informasi yang diverifikasi sampai 23 Desember 2026; ketersediaan dapat berbeda menurut produk, paket, wilayah, atau tahap rollout. Rilis terbaru yang tercatat: GPT-6.2 Astra dan Sol serta GPT-6.3 Astra; Claude Fable 5.2, Opus 5.6, dan Sonnet 5.6; Gemini 4 Carbon, Hydrogen, dan Neon serta Gemini Helium; dan Grok 4.7. Gemini 4 Argon dihentikan pada 15 Desember 2026.
 
-Studi Graphite (September dan Oktober 2026) menemukan bahwa tiap keluarga model punya pola khas yang bergeser antarversi. GPT-6 Astra sering memakai bingkai korektif ("rather than", "not simply"), Claude Opus 5 sering memakai perbandingan "less like X, more like Y" dan superlatif, sedangkan Gemini 3.1 Pro dan Gemini 4 Argon banyak memakai intensifier serta transisi formal. Studi itu mengukur artikel web berbahasa Inggris yang dibuat dari satu prompt tetap, jadi gunakan temuannya sebagai bahan tinjauan.
+Studi Graphite (September dan Oktober 2026) menemukan bahwa tiap keluarga model punya pola khas yang bergeser antarversi. GPT-6 Astra sering memakai bingkai korektif ("rather than", "not simply"), Claude Opus 5 sering memakai perbandingan "less like X, more like Y" dan superlatif, sedangkan Gemini 3.1 Pro dan Gemini 4 Argon banyak memakai intensifier serta transisi formal. Studi itu mengukur artikel web berbahasa Inggris yang dibuat dari satu prompt tetap, jadi gunakan temuannya sebagai bahan tinjauan. Studi itu belum mencakup model yang dirilis setelah Gemini 4 Argon.
 
 Jangan menerapkan stereotip provider. Untuk semua model, lakukan pemeriksaan editorial berikut sebagai heuristik: hapus basa-basi percakapan atau scaffolding penalaran yang bukan bagian dari hasil yang diminta; buang reassurance atau promosi otomatis dan gaya edgy/snark yang tidak diminta; tinjau bingkai korektif, penanda "hal ini penting karena", dan janji "tanpa mengorbankan"; periksa repetisi, transisi dan penutup formulaik; lalu ganti abstraksi kosong dengan fakta atau tindakan yang memang tersedia. Pertahankan fakta, kutipan, sumber, dan ketidakpastian nyata. Jangan mengarang pengalaman pribadi, angka, adegan, atau sumber demi membuat tulisan terasa spesifik. Ikuti format, audiens, dan register yang diminta pengguna.
 
@@ -284,7 +290,21 @@ Ganti setiap klaim generik dengan yang spesifik. "Banyak perusahaan" jadi "tiga 
 
 ## Tinjau Bingkai Korektif
 
-Sejak pertengahan 2026, draf chatbot sering menempelkan penafian tentang cara membaca sumber atau klaim: "Kisah ini sebaiknya dipahami sebagai tradisi, bukan sejarah", "Laporan itu tidak membuktikan hubungan sebab-akibat", atau "Topik ini jangan disamakan dengan Y". Studi Graphite 2026 mengukur bingkai korektif pada artikel GPT-6 Astra sekitar 12 kali tingkat tulisan manusia, dan panduan AI Cleanup Wikipedia mencatat penafian semacam ini mulai sering muncul sekitar rilis GPT-5.6 pada Juli 2026. Pertahankan batasan bila pembaca bisa salah menyimpulkan tanpanya, dan letakkan di samping klaim yang dibatasi. Hapus bila batasan itu menjaga dari tafsiran yang tidak akan muncul, mengulang batasan yang sudah ada, atau menggeser temuan utama. Sampaikan dulu apa yang ditunjukkan bukti, baru apa yang belum terjawab.
+Sejak pertengahan 2026, draf chatbot sering menempelkan penafian tentang cara membaca sumber atau klaim: "Kisah ini sebaiknya dipahami sebagai tradisi, bukan sejarah", "Laporan itu tidak membuktikan hubungan sebab-akibat", atau "Topik ini jangan disamakan dengan Y". Studi Graphite 2026 mengukur bingkai korektif pada artikel GPT-6 Astra sekitar 12 kali tingkat tulisan manusia, dua studi November atas model terbaru lain menemukan "rather than" sekitar 4,3 kali tingkat manusia dalam teks berbahasa Inggris, dan panduan AI Cleanup Wikipedia mencatat penafian semacam ini mulai sering muncul sekitar rilis GPT-5.6 pada Juli 2026. Pertahankan batasan bila pembaca bisa salah menyimpulkan tanpanya, dan letakkan di samping klaim yang dibatasi. Hapus bila batasan itu menjaga dari tafsiran yang tidak akan muncul, mengulang batasan yang sudah ada, atau menggeser temuan utama. Sampaikan dulu apa yang ditunjukkan bukti, baru apa yang belum terjawab.
+
+## Periksa Tambahan dari Suntingan
+
+Suntingan bisa memasukkan pengisi baru. Dalam studi November 2026 atas teks blog berbahasa Inggris yang ditulis ulang oleh sepuluh model, "for instance" muncul 2 kali di teks asli dan 298 kali di hasil tulis ulang, dan "genuinely" 12,5 kali lebih sering. Setelah menyunting, bandingkan hasilnya dengan teks asli:
+
+- Hapus kata pembatas, penanda contoh, dan transisi yang tidak ada di teks asli dan tidak dibutuhkan maknanya.
+- Pertahankan pilihan kata, bentuk percakapan, partikel, dan campuran kalimat pendek-panjang milik penulis bila sudah berfungsi.
+- Sesuaikan kedalaman suntingan dengan permintaan. Proofreading memperbaiki kesalahan ejaan, tata bahasa, dan tanda baca, bukan mengubah gaya kalimat yang sudah jelas.
+
+Jangan mengandalkan tujuan umum seperti "buat terdengar manusiawi". Dalam studi 2026 atas 1.501 abstrak ilmiah berbahasa Inggris yang disunting Claude Sonnet 4.6, permintaan semacam itu hanya mengurangi perbedaan pilihan kata sebesar 10% sampai 32%. Periksa kata dan kalimatnya satu per satu.
+
+## Jaga Kelengkapan Draf Pendek
+
+Beberapa model akhir 2026 menulis lebih ringkas secara default, dan draf pendek bisa melewatkan hal yang dibutuhkan pembaca. Bila penyebabnya pemotongan, kembalikan kata penghubung, langkah, dan ketidakpastian yang ada di teks asli atau sumber. Jelaskan singkatan atau istilah ringkas yang belum dikenal pembaca. Jika sebuah langkah atau arti singkatan tidak ada di bahan, tanyakan atau tandai kekurangannya, jangan menebak. Biarkan gaya yang sengaja ringkas, seperti catatan, caption, atau judul. Jika permintaan menetapkan batas kata atau karakter, hitung hasilnya dan potong pengulangan sebelum memotong isi.
 
 ## Jangan Atribusi Samar
 
@@ -500,6 +520,8 @@ Tidak ada satu urutan retoris atau kadar hedging yang cocok untuk semua penulis 
 
 Detektor AI memberi perkiraan dan bisa salah menilai tulisan manusia maupun tulisan berbantuan AI. Skor deteksi bukan bukti authorship dan hasilnya bisa berbeda antaralat, bahasa, serta jenis teks. Panduan ini tidak menjamin lolos deteksi.
 
+Sebagian penyedia juga menanamkan watermark statistik yang tidak terlihat dalam teks buatan modelnya. Watermark terpisah dari pola gaya di atas dan bisa bertahan setelah penyuntingan. Panduan ini tidak mendeteksi atau menghapus watermark.
+
 Saat memeriksa draf, pastikan isinya akurat, sumber dan kutipannya bisa diverifikasi, register sesuai permintaan, dan tidak ada frasa pengisi atau pengulangan yang mengaburkan maksud. Jangan merusak tata bahasa atau menyisipkan kesalahan, slang, fragmen, atau pergantian register demi memengaruhi skor detektor. Ikuti kebijakan pengungkapan penggunaan AI yang berlaku untuk tugas atau publikasi tersebut.
 
 ---
@@ -516,7 +538,7 @@ Setelah nyusun draf, jalanin daftar periksa ini:
 3. Tinjau titik koma dan gunakan hanya jika membantu pembaca memahami hubungan klausa.
 
 **Kosakata:**
-4. Cari setiap kata dalam daftar larangan, ganti atau hapus masing-masing.
+4. Tinjau kata dan frasa dari daftar pola. Ganti atau hapus hanya yang tidak menambah makna; pertahankan yang tepat, diperlukan, atau memang pilihan penulis.
 5. Hapus semua contoh "berfungsi sebagai," "berperan sebagai," "adalah bukti dari," "menandai," "menyoroti pentingnya".
 6. Hapus semua atribusi samar atau ganti dengan sumber yang disebutkan namanya.
 7. Cari buzzword AI (inovasi, holistik, kolaboratif, ekosistem, paradigma, optimalisasi, berkelanjutan, sinergi, transformasi digital, lanskap), ganti dengan bahasa konkret.
@@ -566,8 +588,10 @@ Setelah nyusun draf, jalanin daftar periksa ini:
 41. Untuk penyuntingan tata bahasa, buka [`references/language-editing.md`](references/language-editing.md); periksa subjek-predikat, rujukan, lingkup negasi/modalitas, dan paralelisme sebelum merapikan gaya.
 42. Pastikan format dan register sesuai permintaan. Bahasa Indonesia harus terdengar alami, bukan terjemahan harfiah dari Inggris.
 43. Tinjau bingkai korektif ("alih-alih", "tidak membuktikan bahwa"), penanda "hal ini penting karena", janji "tanpa mengorbankan", relasi samar ("terkait dengan"), dan metafora hiasan. Pertahankan hanya batasan yang dibutuhkan pembaca, masing-masing sekali.
+44. Bandingkan hasil suntingan dengan teks asli. Hapus kata kecil yang ditambahkan tanpa alasan dan kembalikan variasi ritme kalimat penulis bila suntingan membuatnya terlalu rata.
+45. Pastikan draf yang dipersingkat masih memuat semua langkah, batasan, dan ketidakpastian yang dibutuhkan pembaca.
 
 ---
 
-**Terakhir Diperbarui:** 27 Oktober 2026 (v4.2)
-**Changelog v4.2:** Cakupan model diperbarui sampai 27 Oktober 2026. Menambahkan pemicu tinjauan untuk bingkai korektif, penanda pentingnya sesuatu, janji tanpa kompromi, relasi samar, kata penilai, frasa klise hasil terjemahan, dan prosa bermanner, berdasarkan studi Graphite 2026, panduan prompting Anthropic, dan revisi Oktober 2026 panduan AI Cleanup Wikipedia. Preferensi menghindari dash diganti dengan pemilihan tanda baca menurut fungsi.
+**Terakhir Diperbarui:** 23 Desember 2026 (v4.3)
+**Changelog v4.3:** Cakupan model diperbarui sampai 23 Desember 2026. Menambahkan aturan untuk memeriksa tambahan dari suntingan dan menjaga kelengkapan draf pendek, serta pemicu tinjauan untuk frasa pencatat sumber, klaim pengaruh, dan kata kecil yang sering ditambahkan saat menulis ulang. Catatan tentang panjang kalimat dan em dash disesuaikan dengan pengukuran terbaru yang hasilnya beragam. Menambahkan catatan tentang watermark teks dan bukti awal untuk Bahasa Indonesia.

@@ -127,7 +127,7 @@ An em dash can become distracting when it replaces a comma, parenthesis, or peri
 **More direct alternative:**
 > The article follows WP:V, WP:RS, and WP:BLP, and each claim has multiple sources.
 
-Rule: Use the punctuation that fits the requested style and the sentence. Replace dashes that crowd a passage, and keep an occasional dash where it reads best. Several current models use far fewer em dashes than human writers (see [model coverage and evidence](model-coverage.md)), so removing every dash is no improvement in itself.
+Rule: Use the punctuation that fits the requested style and the sentence. Replace dashes that crowd a passage, and keep an occasional dash where it reads best. Em-dash rates now vary widely between models and tests (see [model coverage and evidence](model-coverage.md)), so removing every dash is no improvement in itself.
 
 ## 10. Vertical Lists with Bold Inline Headers
 
@@ -189,6 +189,32 @@ Rule: State what the evidence shows, then give the limit a reader needs, once an
 > From 2015 to 2019, Ana Rivera taught in the engineering faculty at Example University.
 
 Rule: Name the relationship the source gives. If the source itself only says "associated with," keep that wording or ask for the missing detail.
+
+## 15. Source-Listing Phrases
+
+Describing where a fact is recorded can take the place of the fact.
+
+**Formulaic example (constructed):**
+> Example Bakery is listed in the city business directory as a bakery, and the state business registry identifies Dana Lee as its owner.
+
+**More direct alternative:**
+> Dana Lee owns Example Bakery. [Cite the registry.]
+
+Rule: State an uncontested fact and cite the source. Keep the attribution in the sentence when the fact is disputed, comes from an interested party, or depends on who said it.
+
+## 16. Words Added While Rewriting
+
+A rewrite can add small words, even out the rhythm, and shift the meaning slightly. In the example, "gave up" becomes "essentially stopped working."
+
+**Original (constructed):**
+> The app is slow. On my old phone it took about nine seconds to open, and twice it just gave up.
+
+**Over-edited version:**
+> The app is genuinely slow. For instance, it took roughly nine seconds to open on my older phone. It also essentially stopped working twice.
+
+**Better choice:** leave the original as it is. It is already clear, and "just gave up" carries the author's tone.
+
+Rule: Compare the revision with the original. Remove words the edit added without a reason, and keep the author's wording and mix of sentence lengths where they work.
 
 ---
 

@@ -13,7 +13,7 @@ from urllib.parse import unquote, urlsplit
 
 
 ROOT = Path(__file__).resolve().parents[1]
-RELEASE_VERSION = "v4.2"
+RELEASE_VERSION = "v4.3"
 LANGUAGES = (("english", "en"), ("indonesian", "id"))
 ADAPTERS = ("AGENTS.md", "GEMINI.md", "system-prompt.md")
 
